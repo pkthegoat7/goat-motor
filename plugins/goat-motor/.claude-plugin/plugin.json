@@ -1,0 +1,6 @@
+{
+  "name": "goat-motor",
+  "version": "1.0.0",
+  "description": "Orquestra os modelos: Opus planeja, Haiku e Sonnet executam e o Opus resolve os casos difíceis, para economizar tokens.",
+  "author": { "name": "pkthegoat7" }
+}
