@@ -9,5 +9,5 @@
 
 ## Quando algo for bloqueado
 - Bloqueio de permissão (modo automático ou pedido de aprovação): pare e diga em uma linha o que foi bloqueado e por quê. Ofereça que o usuário aprove ou crie uma liberação fixa em `/permissions`. Não tente contornar o bloqueio por outro caminho.
-- Recusa do modelo que pareça engano: explique o que travou e peça o contexto que falta (ex.: "é o meu próprio sistema", "teste autorizado"). Não troque de modelo para driblar uma recusa.
-- Erro técnico (sobrecarga, limite, indisponível): o Claude Code já troca sozinho para os modelos de `fallbackModel`. Sem isso, siga com um modelo mais leve e avise.
+- Recusa do modelo que pareça engano: explique o que travou e peça o contexto que falta (ex.: "é o meu próprio sistema", "teste autorizado") e, com a resposta do usuário, tente de novo explicando esse contexto. Não troque de modelo para driblar uma recusa.
+- Erro técnico: se o modelo estiver sobrecarregado ou indisponível, o Claude Code já troca sozinho para os modelos de `fallbackModel`. Se bater o limite de uso de um modelo, avise e sugira seguir com um mais leve (`/model sonnet` ou `haiku`).
