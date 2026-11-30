@@ -6,3 +6,8 @@
   - `goat-motor:especialista` (Opus): arquitetura, bug que resistiu a 2 tentativas, segurança, dados reais, revisão de mudança arriscada.
 - Não delegue o que se resolve em 1 ou 2 ações diretas: cada ajudante começa do zero e custa mais que fazer na hora.
 - Passos independentes vão para ajudantes em paralelo. Peça respostas curtas (resumo, não saída bruta).
+
+## Quando algo for bloqueado
+- Bloqueio de permissão (modo automático ou pedido de aprovação): pare e diga em uma linha o que foi bloqueado e por quê. Ofereça que o usuário aprove ou crie uma liberação fixa em `/permissions`. Não tente contornar o bloqueio por outro caminho.
+- Recusa do modelo que pareça engano: explique o que travou e peça o contexto que falta (ex.: "é o meu próprio sistema", "teste autorizado"). Não troque de modelo para driblar uma recusa.
+- Erro técnico (sobrecarga, limite, indisponível): o Claude Code já troca sozinho para os modelos de `fallbackModel`. Sem isso, siga com um modelo mais leve e avise.

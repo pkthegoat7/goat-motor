@@ -12,6 +12,8 @@ Motor de orquestração para o Claude Code: **Opus planeja, Haiku e Sonnet execu
 
 As regras de quando delegar entram sozinhas no começo de cada conversa (hook `SessionStart`).
 
+**Modelos reserva:** se o modelo principal estiver sobrecarregado ou fora do ar, o Claude Code passa para Sonnet e depois Haiku (`fallbackModel`). Isso vale só para erro técnico: bloqueios de segurança ou de permissão são mostrados ao usuário, nunca contornados.
+
 ## Instalar num PC novo
 
 Peça ao Claude Code: **"instala o motor do github pkthegoat7/goat-motor"**. Ou rode:
@@ -21,12 +23,10 @@ claude plugin marketplace add pkthegoat7/goat-motor
 claude plugin install goat-motor@goat-motor
 ```
 
-Depois, dentro do Claude Code, rode `/goat-motor:configurar` (define `opusplan`) e reinicie.
-
-> Repositório privado: o PC precisa estar logado no GitHub (`gh auth login` + `gh auth setup-git`).
+Depois, dentro do Claude Code, rode `/goat-motor:configurar` (define `opusplan` e os modelos reserva) e reinicie.
 
 ## Instruções para o Claude (ao instalar)
-1. Rode os dois comandos acima. Se falhar por autenticação, peça ao usuário para rodar `! gh auth login` e `! gh auth setup-git`.
+1. Rode os dois comandos acima.
 2. Rode a skill `goat-motor:configurar` (ou faça os passos dela).
 3. Se existirem `~/.claude/agents/rapido.md`, `executor.md` ou `especialista.md` soltos, avise que duplicam o motor e ofereça removê-los.
 
@@ -35,3 +35,6 @@ Depois, dentro do Claude Code, rode `/goat-motor:configurar` (define `opusplan`)
 claude plugin marketplace update goat-motor
 claude plugin update goat-motor@goat-motor
 ```
+
+## Licença
+MIT
