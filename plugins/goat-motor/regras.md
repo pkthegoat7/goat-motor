@@ -1,6 +1,7 @@
 # goat-motor: orquestração por modelo (economizar tokens)
 - Planejar é com o Opus (modo plano / `opusplan`): para tarefa grande, primeiro um plano curto em passos, cada um marcado com quem executa.
-- Delegue pelo custo mínimo suficiente:
+- Frontend (telas, componentes, HTML, CSS, layout, animação, bug visual): use SEMPRE `goat-motor:frontend` (Opus), mesmo que a tarefa seja pequena. Vale acima das regras de custo abaixo.
+- No restante, delegue pelo custo mínimo suficiente:
   - `goat-motor:rapido` (Haiku): buscas, ler/resumir arquivos e logs, rodar build/testes e resumir, edições mecânicas especificadas.
   - `goat-motor:executor` (Sonnet): implementar passos do plano, bugs com causa conhecida, testes.
   - `goat-motor:especialista` (Opus): arquitetura, bug que resistiu a 2 tentativas, segurança, dados reais, revisão de mudança arriscada.

@@ -9,6 +9,7 @@ Motor de orquestração para o Claude Code: **Opus planeja, Haiku e Sonnet execu
 | `goat-motor:rapido` | Haiku | Buscas, resumos, rodar build/testes, edições mecânicas |
 | `goat-motor:executor` | Sonnet | Implementar passos do plano |
 | `goat-motor:especialista` | Opus | Arquitetura, bugs difíceis, segurança, dados |
+| `goat-motor:frontend` | Opus | Toda tarefa de interface, mesmo pequena |
 
 As regras de quando delegar entram sozinhas no começo de cada conversa (hook `SessionStart`).
 

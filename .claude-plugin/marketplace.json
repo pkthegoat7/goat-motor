@@ -8,7 +8,7 @@
       "name": "goat-motor",
       "source": "./plugins/goat-motor",
       "description": "Orquestra os modelos: Opus planeja, Haiku e Sonnet executam e o Opus resolve os casos difíceis, para economizar tokens.",
-      "version": "1.1.1"
+      "version": "1.2.0"
     }
   ],
   "description": "Motor de orquestração por modelo para o Claude Code"
